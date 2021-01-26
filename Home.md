@@ -12,4 +12,4 @@ Welcome to the GitHub-tutorial wiki!
 # insert links
 [Technowrites](www.technowrites.com)
 # insert email address
-[contact me](rashmi.sanal.k@gmail.com)
+[contact me](mailto:rashmi.sanal.k@gmail.com)
